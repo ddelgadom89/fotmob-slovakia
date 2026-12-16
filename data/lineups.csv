@@ -2243,3 +2243,135 @@ match_id,team_id,team,formation,player_id,player,position_id,minutes,league,date
 5772237,2437.0,Zeleziarne Podbrezová,3-4-1-2,1617137.0,Maksym Khyminets,85.0,61.0,slovakia,2026-12-06
 5772237,2437.0,Zeleziarne Podbrezová,3-4-1-2,412362.0,Martin Chrien,104.0,90.0,slovakia,2026-12-06
 5772237,2437.0,Zeleziarne Podbrezová,3-4-1-2,933974.0,Francis Momoh,106.0,46.0,slovakia,2026-12-06
+5772243,555292.0,Skalica,4-4-2,465248.0,Martin Junas,11.0,90.0,slovakia,2026-12-12
+5772243,555292.0,Skalica,4-4-2,1042012.0,Samuel Sula,32.0,90.0,slovakia,2026-12-12
+5772243,555292.0,Skalica,4-4-2,657909.0,Oliver Podhorín,34.0,90.0,slovakia,2026-12-12
+5772243,555292.0,Skalica,4-4-2,213184.0,Filip Twardzik,36.0,90.0,slovakia,2026-12-12
+5772243,555292.0,Skalica,4-4-2,1382992.0,Martin Černek,38.0,90.0,slovakia,2026-12-12
+5772243,555292.0,Skalica,4-4-2,293482.0,Erik Daniel,72.0,90.0,slovakia,2026-12-12
+5772243,555292.0,Skalica,4-4-2,1250274.0,Patrick Karhan,74.0,19.0,slovakia,2026-12-12
+5772243,555292.0,Skalica,4-4-2,467591.0,Damián Bariš,76.0,90.0,slovakia,2026-12-12
+5772243,555292.0,Skalica,4-4-2,1344891.0,Petr Pudhorocký,78.0,64.0,slovakia,2026-12-12
+5772243,555292.0,Skalica,4-4-2,298181.0,Adam Morong,104.0,90.0,slovakia,2026-12-12
+5772243,555292.0,Skalica,4-4-2,1901623.0,Philip Obinna,106.0,90.0,slovakia,2026-12-12
+5772243,611956.0,Komárno,5-4-1,250390.0,Branislav Pindroch,11.0,90.0,slovakia,2026-12-12
+5772243,611956.0,Komárno,5-4-1,1211256.0,Nikita Vlasenko,33.0,90.0,slovakia,2026-12-12
+5772243,611956.0,Komárno,5-4-1,1548366.0,Martin Šimko,35.0,90.0,slovakia,2026-12-12
+5772243,611956.0,Komárno,5-4-1,861989.0,Dominik Špiriak,37.0,90.0,slovakia,2026-12-12
+5772243,611956.0,Komárno,5-4-1,1018960.0,Nándor Tamás,51.0,46.0,slovakia,2026-12-12
+5772243,611956.0,Komárno,5-4-1,407788.0,Šimon Šmehyl,59.0,90.0,slovakia,2026-12-12
+5772243,611956.0,Komárno,5-4-1,1027324.0,Ján Bernát,72.0,79.0,slovakia,2026-12-12
+5772243,611956.0,Komárno,5-4-1,679129.0,Dan Ožvolda,74.0,60.0,slovakia,2026-12-12
+5772243,611956.0,Komárno,5-4-1,861991.0,Kristóf Domonkos,76.0,90.0,slovakia,2026-12-12
+5772243,611956.0,Komárno,5-4-1,1385879.0,Andy Masaryk,78.0,65.0,slovakia,2026-12-12
+5772243,611956.0,Komárno,5-4-1,1058380.0,Ganbold Ganbayar,115.0,60.0,slovakia,2026-12-12
+5772242,4662.0,Spartak Trnava,3-4-3,761720.0,Martin Vantruba,11.0,90.0,slovakia,2026-12-12
+5772242,4662.0,Spartak Trnava,3-4-3,250451.0,Erik Sabo,33.0,90.0,slovakia,2026-12-12
+5772242,4662.0,Spartak Trnava,3-4-3,1243551.0,Marek Ujlaky,35.0,46.0,slovakia,2026-12-12
+5772242,4662.0,Spartak Trnava,3-4-3,769353.0,Kristián Koštrna,37.0,90.0,slovakia,2026-12-12
+5772242,4662.0,Spartak Trnava,3-4-3,696422.0,Libor Holík,72.0,90.0,slovakia,2026-12-12
+5772242,4662.0,Spartak Trnava,3-4-3,923185.0,Roman Begala,74.0,90.0,slovakia,2026-12-12
+5772242,4662.0,Spartak Trnava,3-4-3,1067267.0,Giorgi Moistsrapishvili,76.0,88.0,slovakia,2026-12-12
+5772242,4662.0,Spartak Trnava,3-4-3,852163.0,Juanmi Carrion,78.0,60.0,slovakia,2026-12-12
+5772242,4662.0,Spartak Trnava,3-4-3,858406.0,Philip Azango,103.0,60.0,slovakia,2026-12-12
+5772242,4662.0,Spartak Trnava,3-4-3,1167249.0,Timotej Kudlička,105.0,90.0,slovakia,2026-12-12
+5772242,4662.0,Spartak Trnava,3-4-3,1664209.0,Filip Trello,107.0,60.0,slovakia,2026-12-12
+5772242,10186.0,Ružomberok,5-4-1,1393471.0,Dávid Húska,11.0,90.0,slovakia,2026-12-12
+5772242,10186.0,Ružomberok,5-4-1,681290.0,Dominik Kostka,33.0,90.0,slovakia,2026-12-12
+5772242,10186.0,Ružomberok,5-4-1,741859.0,Daniel Köstl,35.0,90.0,slovakia,2026-12-12
+5772242,10186.0,Ružomberok,5-4-1,1280244.0,Alexander Selecký,37.0,90.0,slovakia,2026-12-12
+5772242,10186.0,Ružomberok,5-4-1,1751834.0,Patrik Jevoš,51.0,73.0,slovakia,2026-12-12
+5772242,10186.0,Ružomberok,5-4-1,952053.0,Marián Chobot,59.0,90.0,slovakia,2026-12-12
+5772242,10186.0,Ružomberok,5-4-1,1552490.0,Vojtěch Hranoš,72.0,86.0,slovakia,2026-12-12
+5772242,10186.0,Ružomberok,5-4-1,1233664.0,Samuel Lavrincík,74.0,90.0,slovakia,2026-12-12
+5772242,10186.0,Ružomberok,5-4-1,1223058.0,Oliver Luterán,76.0,90.0,slovakia,2026-12-12
+5772242,10186.0,Ružomberok,5-4-1,253844.0,Štefan Gerec,78.0,73.0,slovakia,2026-12-12
+5772242,10186.0,Ružomberok,5-4-1,1067138.0,Marko Kelemen,115.0,73.0,slovakia,2026-12-12
+5772240,6496.0,Trenčín,4-4-2,1658233.0,Andrija Katić,11.0,90.0,slovakia,2026-12-12
+5772240,6496.0,Trenčín,4-4-2,431530.0,Lukás Skovajsa,32.0,90.0,slovakia,2026-12-12
+5772240,6496.0,Trenčín,4-4-2,862127.0,Richard Križan,34.0,90.0,slovakia,2026-12-12
+5772240,6496.0,Trenčín,4-4-2,979756.0,Loïc Bessilé,36.0,90.0,slovakia,2026-12-12
+5772240,6496.0,Trenčín,4-4-2,1416268.0,Jaroslav Holp,38.0,90.0,slovakia,2026-12-12
+5772240,6496.0,Trenčín,4-4-2,2020221.0,Nikola Jovanović,72.0,60.0,slovakia,2026-12-12
+5772240,6496.0,Trenčín,4-4-2,1575790.0,Tadeás Hájovsky,74.0,90.0,slovakia,2026-12-12
+5772240,6496.0,Trenčín,4-4-2,841927.0,Markus Poom,76.0,90.0,slovakia,2026-12-12
+5772240,6496.0,Trenčín,4-4-2,1280730.0,Ridwan Sanusi,78.0,90.0,slovakia,2026-12-12
+5772240,6496.0,Trenčín,4-4-2,1553482.0,Lukás Mikulaj,104.0,90.0,slovakia,2026-12-12
+5772240,6496.0,Trenčín,4-4-2,1677130.0,Clement Ansah,106.0,90.0,slovakia,2026-12-12
+5772240,9899.0,Zemplín Michalovce,4-3-3,349736.0,Patrik Lukác,11.0,90.0,slovakia,2026-12-12
+5772240,9899.0,Zemplín Michalovce,4-3-3,250987.0,Lukás Pauschek,32.0,90.0,slovakia,2026-12-12
+5772240,9899.0,Zemplín Michalovce,4-3-3,1118866.0,Tornike Dzotsenidze,34.0,90.0,slovakia,2026-12-12
+5772240,9899.0,Zemplín Michalovce,4-3-3,1321089.0,Polydefkis Volanakis,36.0,90.0,slovakia,2026-12-12
+5772240,9899.0,Zemplín Michalovce,4-3-3,1515531.0,Franck Bahi,38.0,90.0,slovakia,2026-12-12
+5772240,9899.0,Zemplín Michalovce,4-3-3,661109.0,Martin Bednár,73.0,90.0,slovakia,2026-12-12
+5772240,9899.0,Zemplín Michalovce,4-3-3,825955.0,Abdul Zubairu,75.0,71.0,slovakia,2026-12-12
+5772240,9899.0,Zemplín Michalovce,4-3-3,1098815.0,Ben Cottrell,77.0,83.0,slovakia,2026-12-12
+5772240,9899.0,Zemplín Michalovce,4-3-3,657918.0,Martin Koscelník,103.0,71.0,slovakia,2026-12-12
+5772240,9899.0,Zemplín Michalovce,4-3-3,556867.0,Elvis Mashike Sukisa,105.0,71.0,slovakia,2026-12-12
+5772240,9899.0,Zemplín Michalovce,4-3-3,1611858.0,Luka Lemishko,107.0,82.0,slovakia,2026-12-12
+5772241,2437.0,Zeleziarne Podbrezová,3-4-1-2,958417.0,Ivan Rehák,11.0,90.0,slovakia,2026-12-12
+5772241,2437.0,Zeleziarne Podbrezová,3-4-1-2,1580394.0,Rene Lampreht,33.0,46.0,slovakia,2026-12-12
+5772241,2437.0,Zeleziarne Podbrezová,3-4-1-2,1235618.0,Jakub Luka,35.0,90.0,slovakia,2026-12-12
+5772241,2437.0,Zeleziarne Podbrezová,3-4-1-2,1788865.0,Radek Kejval,37.0,90.0,slovakia,2026-12-12
+5772241,2437.0,Zeleziarne Podbrezová,3-4-1-2,1617137.0,Maksym Khyminets,62.0,62.0,slovakia,2026-12-12
+5772241,2437.0,Zeleziarne Podbrezová,3-4-1-2,275457.0,Samuel Stefánik,64.0,90.0,slovakia,2026-12-12
+5772241,2437.0,Zeleziarne Podbrezová,3-4-1-2,1106905.0,Samson Tijani,66.0,90.0,slovakia,2026-12-12
+5772241,2437.0,Zeleziarne Podbrezová,3-4-1-2,1418570.0,Ondřej Deml,68.0,87.0,slovakia,2026-12-12
+5772241,2437.0,Zeleziarne Podbrezová,3-4-1-2,1383060.0,Peter Kovácik,85.0,90.0,slovakia,2026-12-12
+5772241,2437.0,Zeleziarne Podbrezová,3-4-1-2,412362.0,Martin Chrien,104.0,86.0,slovakia,2026-12-12
+5772241,2437.0,Zeleziarne Podbrezová,3-4-1-2,1683591.0,Balša Mrvaljević,106.0,46.0,slovakia,2026-12-12
+5772241,6022.0,Žilina,3-4-3,862124.0,Dávid Sípos,11.0,90.0,slovakia,2026-12-12
+5772241,6022.0,Žilina,3-4-3,1079866.0,Marko Roginić,33.0,90.0,slovakia,2026-12-12
+5772241,6022.0,Žilina,3-4-3,1340909.0,Johan Albin,35.0,90.0,slovakia,2026-12-12
+5772241,6022.0,Žilina,3-4-3,1729633.0,Marcus Traore,37.0,90.0,slovakia,2026-12-12
+5772241,6022.0,Žilina,3-4-3,1552487.0,Timotej Hranica,72.0,90.0,slovakia,2026-12-12
+5772241,6022.0,Žilina,3-4-3,340815.0,Miroslav Kácer,74.0,90.0,slovakia,2026-12-12
+5772241,6022.0,Žilina,3-4-3,1610892.0,Fabian Bzdyl,76.0,90.0,slovakia,2026-12-12
+5772241,6022.0,Žilina,3-4-3,1574205.0,František Kósa,78.0,79.0,slovakia,2026-12-12
+5772241,6022.0,Žilina,3-4-3,1481496.0,Xavier Adang,103.0,90.0,slovakia,2026-12-12
+5772241,6022.0,Žilina,3-4-3,1213968.0,Dani Homet,105.0,79.0,slovakia,2026-12-12
+5772241,6022.0,Žilina,3-4-3,1135381.0,Patrik Iľko,107.0,90.0,slovakia,2026-12-12
+5772245,2169.0,Dukla Banská Bystrica,4-2-3-1,72445.0,Lukás Hroššo,11.0,90.0,slovakia,2026-12-13
+5772245,2169.0,Dukla Banská Bystrica,4-2-3-1,1764428.0,Maik Gomes,32.0,90.0,slovakia,2026-12-13
+5772245,2169.0,Dukla Banská Bystrica,4-2-3-1,977781.0,Mikulás Bakaľa,34.0,90.0,slovakia,2026-12-13
+5772245,2169.0,Dukla Banská Bystrica,4-2-3-1,620153.0,Lubomir Willweber,36.0,90.0,slovakia,2026-12-13
+5772245,2169.0,Dukla Banská Bystrica,4-2-3-1,1337105.0,Kazeem Bolaji,38.0,90.0,slovakia,2026-12-13
+5772245,2169.0,Dukla Banská Bystrica,4-2-3-1,173376.0,Jakub Považanec,64.0,90.0,slovakia,2026-12-13
+5772245,2169.0,Dukla Banská Bystrica,4-2-3-1,588464.0,David Richtarech,66.0,65.0,slovakia,2026-12-13
+5772245,2169.0,Dukla Banská Bystrica,4-2-3-1,929807.0,Regő Szánthó,83.0,65.0,slovakia,2026-12-13
+5772245,2169.0,Dukla Banská Bystrica,4-2-3-1,1379839.0,Martin Gjorgievski,85.0,46.0,slovakia,2026-12-13
+5772245,2169.0,Dukla Banská Bystrica,4-2-3-1,555381.0,Róbert Polievka,87.0,90.0,slovakia,2026-12-13
+5772245,2169.0,Dukla Banská Bystrica,4-2-3-1,72403.0,Michal Ďuriš,115.0,8.0,slovakia,2026-12-13
+5772245,969268.0,FC Košice,3-4-1-2,657901.0,Matus Kira,11.0,90.0,slovakia,2026-12-13
+5772245,969268.0,FC Košice,3-4-1-2,696453.0,Daniel Magda,33.0,90.0,slovakia,2026-12-13
+5772245,969268.0,FC Košice,3-4-1-2,609841.0,Taylor Moore,35.0,90.0,slovakia,2026-12-13
+5772245,969268.0,FC Košice,3-4-1-2,1159230.0,Sebastián Kósa,37.0,90.0,slovakia,2026-12-13
+5772245,969268.0,FC Košice,3-4-1-2,1515628.0,Miroslav Sovic,62.0,90.0,slovakia,2026-12-13
+5772245,969268.0,FC Košice,3-4-1-2,1133804.0,Filip Lichý,64.0,90.0,slovakia,2026-12-13
+5772245,969268.0,FC Košice,3-4-1-2,1178610.0,Kevor Palumets,66.0,79.0,slovakia,2026-12-13
+5772245,969268.0,FC Košice,3-4-1-2,795808.0,Leonardo Lukačević,68.0,90.0,slovakia,2026-12-13
+5772245,969268.0,FC Košice,3-4-1-2,1055690.0,David Gallovic,85.0,72.0,slovakia,2026-12-13
+5772245,969268.0,FC Košice,3-4-1-2,1664689.0,Milan Rehuš,104.0,79.0,slovakia,2026-12-13
+5772245,969268.0,FC Košice,3-4-1-2,1310467.0,Aleksa Maraš,106.0,72.0,slovakia,2026-12-13
+5772244,6019.0,Slovan Bratislava,4-1-4-1,1072191.0,Aleksandar Popović,11.0,90.0,slovakia,2026-12-13
+5772244,6019.0,Slovan Bratislava,4-1-4-1,888966.0,César Blackman,32.0,90.0,slovakia,2026-12-13
+5772244,6019.0,Slovan Bratislava,4-1-4-1,315814.0,Kenan Bajrič,34.0,90.0,slovakia,2026-12-13
+5772244,6019.0,Slovan Bratislava,4-1-4-1,922722.0,Svetozar Marković,36.0,90.0,slovakia,2026-12-13
+5772244,6019.0,Slovan Bratislava,4-1-4-1,1045565.0,Sandro Cruz,38.0,90.0,slovakia,2026-12-13
+5772244,6019.0,Slovan Bratislava,4-1-4-1,951951.0,Peter Pokorný,65.0,90.0,slovakia,2026-12-13
+5772244,6019.0,Slovan Bratislava,4-1-4-1,552700.0,Tigran Barseghyan,82.0,90.0,slovakia,2026-12-13
+5772244,6019.0,Slovan Bratislava,4-1-4-1,1239580.0,Rahim Ibrahim,84.0,65.0,slovakia,2026-12-13
+5772244,6019.0,Slovan Bratislava,4-1-4-1,1201843.0,Artur Gajdoš,86.0,78.0,slovakia,2026-12-13
+5772244,6019.0,Slovan Bratislava,4-1-4-1,1557209.0,Alexej Maroš,88.0,64.0,slovakia,2026-12-13
+5772244,6019.0,Slovan Bratislava,4-1-4-1,338136.0,Andraž Šporar,115.0,90.0,slovakia,2026-12-13
+5772244,103598.0,DAC 1904 Dunajska Streda,4-2-3-1,1614873.0,Filipe,11.0,90.0,slovakia,2026-12-13
+5772244,103598.0,DAC 1904 Dunajska Streda,4-2-3-1,1178810.0,Tsotne Kapanadze,32.0,90.0,slovakia,2026-12-13
+5772244,103598.0,DAC 1904 Dunajska Streda,4-2-3-1,752357.0,Filip Blažek,34.0,90.0,slovakia,2026-12-13
+5772244,103598.0,DAC 1904 Dunajska Streda,4-2-3-1,940339.0,Klemen Nemanič,36.0,90.0,slovakia,2026-12-13
+5772244,103598.0,DAC 1904 Dunajska Streda,4-2-3-1,1379422.0,Bálint Csóka,38.0,90.0,slovakia,2026-12-13
+5772244,103598.0,DAC 1904 Dunajska Streda,4-2-3-1,1965801.0,Fallou Diongue,64.0,59.0,slovakia,2026-12-13
+5772244,103598.0,DAC 1904 Dunajska Streda,4-2-3-1,1844076.0,Julien Bationo,66.0,90.0,slovakia,2026-12-13
+5772244,103598.0,DAC 1904 Dunajska Streda,4-2-3-1,2091129.0,Prince Owusu,83.0,74.0,slovakia,2026-12-13
+5772244,103598.0,DAC 1904 Dunajska Streda,4-2-3-1,1269276.0,Samsondin Ouro,85.0,90.0,slovakia,2026-12-13
+5772244,103598.0,DAC 1904 Dunajska Streda,4-2-3-1,1155424.0,Ammar Ramadan,87.0,74.0,slovakia,2026-12-13
+5772244,103598.0,DAC 1904 Dunajska Streda,4-2-3-1,1022838.0,Matej Trusa,115.0,59.0,slovakia,2026-12-13
